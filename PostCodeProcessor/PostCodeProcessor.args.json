@@ -1,0 +1,46 @@
+{
+  "FileVersion": 2,
+  "Id": "aa877f9c-ca05-41fb-9a56-8615b610808a",
+  "Items": [
+    {
+      "Id": "7e6ed27f-96da-42f7-bf98-0825233ce7d9",
+      "Command": "Upload Outward Code",
+      "Items": [
+        {
+          "Id": "51829594-e83a-42a2-8735-1d935cacbf09",
+          "Command": "update"
+        },
+        {
+          "Id": "22e5a21e-e14e-460d-995a-060f0fadc78b",
+          "Command": "-w \"CM\""
+        },
+        {
+          "Id": "5f966be2-8d42-4f28-9bc2-88b1bc81df8c",
+          "Command": "-d \"%USERPROFILE%\\\\Downloads\\\\ONSPD_FEB_2024_UK\""
+        },
+        {
+          "Id": "01781f30-c5a1-4385-8948-6dc563da92de",
+          "Command": "--overwrite"
+        }
+      ]
+    },
+    {
+      "Id": "a2d82aab-62d2-45ff-b7e0-1763ac17d5d3",
+      "Command": "Upload Single PostCode",
+      "Items": [
+        {
+          "Id": "69e38d97-43ea-422f-87b6-dd301e9ef76e",
+          "Command": "update"
+        },
+        {
+          "Id": "b9d30c93-3aac-4835-83c8-9399cb26196b",
+          "Command": "-d \"%USERPROFILE%\\\\Downloads\\\\ONSPD_FEB_2024_UK\""
+        },
+        {
+          "Id": "e62d6031-d2fa-4182-a418-8b762e737a27",
+          "Command": "-c \"CM2 7HR\""
+        }
+      ]
+    }
+  ]
+}

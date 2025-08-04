@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "PostCodeProcessor": {
+      "commandName": "Project",
+      "commandLineArgs": "update -d \"%USERPROFILE%\\\\Downloads\\\\ONSPD_FEB_2024_UK\" -c \"CM2 7HR\""
+    }
+  }
+}
